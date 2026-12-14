@@ -20,7 +20,7 @@
     "moment": "^2.31.0",
     "muuri": "^0.9.5",
     "nuxt": "^4.5.1",
-    "nuxt-auth-utils": "0.6.2",
+    "nuxt-auth-utils": "0.6.4",
     "sass": "^1.108.2",
     "vuetify": "^4.4.0",
     "zod": "^4.6.7"
