@@ -6372,10 +6372,10 @@ nth-check@^2.0.1:
   dependencies:
     boolbase "^1.0.0"
 
-nuxt-auth-utils@0.6.4:
-  version "0.6.4"
-  resolved "https://registry.yarnpkg.com/nuxt-auth-utils/-/nuxt-auth-utils-0.6.4.tgz#2a9dc9d8a89677a75afc464f861c13914579bffc"
-  integrity sha512-Bk8hpUuW006VpIZJmjFriRAGCS0kwSVkLg/17ARO4tYvlfhJI1nX7PZ9q/NW5WUxk2mrDeSh6XR3GrWFhntADA==
+nuxt-auth-utils@0.6.5:
+  version "0.6.5"
+  resolved "https://registry.yarnpkg.com/nuxt-auth-utils/-/nuxt-auth-utils-0.6.5.tgz#f47fdaf65d2baccbec89cbab49e732d44a1a1c1e"
+  integrity sha512-Ix+nhYUXiGPMt2pBJIIVmsz2zWpiCWfxg23nv/W5WZie4iV0Q3H1ZDIR8seVmjPWEXVRYx5QDVlPG8mPpoVzrw==
   dependencies:
     "@adonisjs/hash" "^9.1.1"
     "@nuxt/kit" "^4.6.0"
